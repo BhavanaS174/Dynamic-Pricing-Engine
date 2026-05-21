@@ -1,0 +1,6 @@
+{
+  "random_forest_mae_inr": 9.0838,
+  "xgboost_mae_inr": 6.4838,
+  "target_mae_inr": 8.0,
+  "xgboost_beats_target": true
+}
